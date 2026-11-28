@@ -1,0 +1,6 @@
+{
+  "name": "PulseBell",
+  "description": "Randomized interval notification scheduler with daily active hours, custom audio selection, progressive volume ramp-up, and auto-stop duration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

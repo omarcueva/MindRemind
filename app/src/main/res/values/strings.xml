@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PulseBell</string>
+    <string name="notification_channel_name">PulseBell Alerts</string>
+    <string name="notification_channel_description">Scheduled random-interval audio notifications with progressive volume</string>
+    <string name="notification_title_live">PulseBell Chime</string>
+    <string name="notification_title_test">PulseBell Sound Preview</string>
+    <string name="notification_action_stop">Stop Sound</string>
+</resources>
